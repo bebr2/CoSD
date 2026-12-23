@@ -4,8 +4,9 @@
 <h3>基于用户反馈的对比自蒸馏训练框架</h3>
 
 <p>
-  <a href="https://openreview.net/forum?id=scT7T8JiAM"><img src="https://img.shields.io/badge/OpenReview-%E8%AE%BA%E6%96%87%E4%B8%BB%E9%A1%B5-8C1B13?style=for-the-badge" alt="OpenReview"></a>
-  <a href="https://openreview.net/pdf?id=scT7T8JiAM"><img src="https://img.shields.io/badge/PDF-%E4%B8%8B%E8%BD%BD-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDF"></a>
+  <a href="https://arxiv.org/abs/2612.35151"><img src="https://img.shields.io/badge/arXiv-2612.35151-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://huggingface.co/papers/2612.35151"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF%20Papers-2612.35151-FFD21E?style=for-the-badge" alt="HF Papers"></a>
+  <a href="https://www.alphaxiv.org/abs/2612.35151"><img src="https://img.shields.io/badge/alphaXiv-2612.35151-2EA44F?style=for-the-badge" alt="alphaXiv"></a>
   <a href="https://iclr.cc/"><img src="https://img.shields.io/badge/ICLR%202027-Accepted%20%F0%9F%8E%89-2171B5?style=for-the-badge" alt="ICLR 2027"></a>
   <a href="README.md"><img src="https://img.shields.io/badge/Language-English-E5534B?style=for-the-badge" alt="English README"></a>
 </p>
@@ -44,7 +45,7 @@
 
 ## 📢 最新动态
 
-- **[2026.12]** 🎉 **好消息：本文已被 ICLR 2027 录用！** 现已正式开源主实验的精简独立训练脚本（[`train.py`](train.py)）。
+- **[2026.12]** 🎉 **好消息：本文已被 ICLR 2027 录用！** 论文现已上线 [arXiv (`2612.35151`)](https://arxiv.org/abs/2612.35151)、[Hugging Face Papers](https://huggingface.co/papers/2612.35151) 与 [alphaXiv](https://www.alphaxiv.org/abs/2612.35151)，同步开源主实验训练脚本（[`train.py`](train.py)）。
 
 > ⭐ 如果 **CoSD** 对你的科研或上线后持续对齐实践有帮助，欢迎点一颗 Star 支持一下！
 
@@ -200,11 +201,13 @@ torchrun --standalone --nproc_per_node=8 train.py \
 如果 **CoSD** 对你的研究有所启发，欢迎引用我们的论文：
 
 ```bibtex
-@inproceedings{wang2027cosd,
-  title     = {Contrastive Self-Distillation from User Feedback},
-  author    = {Changyue Wang and Qingyao Ai and Mo Yu and Blaze Chen and Weihang Su and Min Zhang and Yiqun Liu},
-  booktitle = {International Conference on Learning Representations (ICLR)},
-  year      = {2027},
-  url       = {https://openreview.net/forum?id=scT7T8JiAM}
+@misc{wang2026contrastiveselfdistillationuserfeedback,
+      title={Contrastive Self-Distillation from User Feedback}, 
+      author={Changyue Wang and Qingyao Ai and Mo Yu and Blaze Chen and Weihang Su and Min Zhang and Yiqun Liu},
+      year={2026},
+      eprint={2612.35151},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.35151}, 
 }
 ```

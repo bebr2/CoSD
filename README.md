@@ -4,8 +4,9 @@
 <h3>Contrastive Self-Distillation from User Feedback</h3>
 
 <p>
-  <a href="https://openreview.net/forum?id=scT7T8JiAM"><img src="https://img.shields.io/badge/OpenReview-Paper-8C1B13?style=for-the-badge" alt="OpenReview"></a>
-  <a href="https://openreview.net/pdf?id=scT7T8JiAM"><img src="https://img.shields.io/badge/PDF-Download-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDF"></a>
+  <a href="https://arxiv.org/abs/2612.35151"><img src="https://img.shields.io/badge/arXiv-2612.35151-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://huggingface.co/papers/2612.35151"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF%20Papers-2612.35151-FFD21E?style=for-the-badge" alt="HF Papers"></a>
+  <a href="https://www.alphaxiv.org/abs/2612.35151"><img src="https://img.shields.io/badge/alphaXiv-2612.35151-2EA44F?style=for-the-badge" alt="alphaXiv"></a>
   <a href="https://iclr.cc/"><img src="https://img.shields.io/badge/ICLR%202027-Accepted%20%F0%9F%8E%89-2171B5?style=for-the-badge" alt="ICLR 2027"></a>
   <a href="README_zh.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3-E5534B?style=for-the-badge" alt="中文文档"></a>
 </p>
@@ -44,7 +45,7 @@
 
 ## 📢 News
 
-- **[2026.12]** 🎉 **CoSD has been accepted to ICLR 2027!** We have released the clean, standalone training script ([`train.py`](train.py)) for our main real-world log experiments.
+- **[2026.12]** 🎉 **CoSD has been accepted to ICLR 2027!** Our paper is now live on [arXiv (`2612.35151`)](https://arxiv.org/abs/2612.35151), [Hugging Face Papers](https://huggingface.co/papers/2612.35151), and [alphaXiv](https://www.alphaxiv.org/abs/2612.35151), alongside the main-experiment training code ([`train.py`](train.py)).
 
 > ⭐ If you find **CoSD** useful for your research or post-deployment alignment workflows, please consider starring this repository!
 
@@ -200,11 +201,13 @@ torchrun --standalone --nproc_per_node=8 train.py \
 If you find **CoSD** helpful in your research, please consider citing our paper:
 
 ```bibtex
-@inproceedings{wang2027cosd,
-  title     = {Contrastive Self-Distillation from User Feedback},
-  author    = {Changyue Wang and Qingyao Ai and Mo Yu and Blaze Chen and Weihang Su and Min Zhang and Yiqun Liu},
-  booktitle = {International Conference on Learning Representations (ICLR)},
-  year      = {2027},
-  url       = {https://openreview.net/forum?id=scT7T8JiAM}
+@misc{wang2026contrastiveselfdistillationuserfeedback,
+      title={Contrastive Self-Distillation from User Feedback}, 
+      author={Changyue Wang and Qingyao Ai and Mo Yu and Blaze Chen and Weihang Su and Min Zhang and Yiqun Liu},
+      year={2026},
+      eprint={2612.35151},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.35151}, 
 }
 ```
